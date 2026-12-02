@@ -21,6 +21,6 @@ Hi, I'm Baalint, a developer from Hungary. I like building things, learning how 
 
 ## ✦ Activity
 
-<img src="assets/activity.svg?v=3" alt="GitHub contribution activity for the last 12 months" width="100%" />
+<img src="assets/activity.svg?v=4" alt="GitHub contribution activity for the last 12 months" width="100%" />
 
 <img src="assets/footer.svg" alt="" width="100%" />
