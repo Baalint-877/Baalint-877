@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Focus areas: native apps, game systems, web">
+<defs><style>
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes shine{from{transform:translateX(-260px)}to{transform:translateX(420px)}}
+.f{animation:float 5s ease-in-out infinite}.s{animation:shine 4.5s ease-in-out infinite}
+</style>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="k0"><rect x="0.0" y="6" width="320.0" height="158" rx="18"/></clipPath>
+<linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+<clipPath id="k1"><rect x="340.0" y="6" width="320.0" height="158" rx="18"/></clipPath>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></linearGradient>
+<clipPath id="k2"><rect x="680.0" y="6" width="320.0" height="158" rx="18"/></clipPath>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+</defs>
+<g class="f" style="animation-delay:0.0s">
+<rect x="0.0" y="6" width="320.0" height="158" rx="18" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+<g clip-path="url(#k0)"><rect x="0.0" y="6" width="320.0" height="3" fill="url(#g0)"/><rect class="s" style="animation-delay:0.0s" x="0.0" y="6" width="120" height="158" fill="url(#sh)" transform="skewX(-18)"/></g>
+<circle cx="276.0" cy="52" r="26" fill="#8B5CF6" fill-opacity=".12"/><circle cx="276.0" cy="52" r="5" fill="#8B5CF6"><animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/></circle>
+<text x="26.0" y="52" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#8B5CF6">01</text>
+<text x="26.0" y="86" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#EDEBFF">Build</text>
+<text x="26.0" y="114" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">Turning ideas into clean, working</text>
+<text x="26.0" y="134" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">projects.</text>
+</g>
+<g class="f" style="animation-delay:0.7s">
+<rect x="340.0" y="6" width="320.0" height="158" rx="18" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+<g clip-path="url(#k1)"><rect x="340.0" y="6" width="320.0" height="3" fill="url(#g1)"/><rect class="s" style="animation-delay:0.9s" x="340.0" y="6" width="120" height="158" fill="url(#sh)" transform="skewX(-18)"/></g>
+<circle cx="616.0" cy="52" r="26" fill="#F472B6" fill-opacity=".12"/><circle cx="616.0" cy="52" r="5" fill="#F472B6"><animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/></circle>
+<text x="366.0" y="52" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#F472B6">02</text>
+<text x="366.0" y="86" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#EDEBFF">Learn</text>
+<text x="366.0" y="114" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">Exploring new languages, tools and</text>
+<text x="366.0" y="134" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">concepts.</text>
+</g>
+<g class="f" style="animation-delay:1.4s">
+<rect x="680.0" y="6" width="320.0" height="158" rx="18" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".10"/>
+<g clip-path="url(#k2)"><rect x="680.0" y="6" width="320.0" height="3" fill="url(#g2)"/><rect class="s" style="animation-delay:1.8s" x="680.0" y="6" width="120" height="158" fill="url(#sh)" transform="skewX(-18)"/></g>
+<circle cx="956.0" cy="52" r="26" fill="#22D3EE" fill-opacity=".12"/><circle cx="956.0" cy="52" r="5" fill="#22D3EE"><animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/></circle>
+<text x="706.0" y="52" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#22D3EE">03</text>
+<text x="706.0" y="86" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#EDEBFF">Ship</text>
+<text x="706.0" y="114" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">Getting things out the door and</text>
+<text x="706.0" y="134" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8A87A8">improving them.</text>
+</g>
+</svg>
