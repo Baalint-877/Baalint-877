@@ -11,7 +11,7 @@
 
 ## ✦ About
 
-Hi, I'm Baalint, a developer from Hungary. I like building things, learning how they work and shipping them.
+Hi, I'm Baalint, a Software and Web Engineer.
 
 <img src="assets/focus.svg" alt="Focus areas: build, learn, ship" width="100%" />
 
