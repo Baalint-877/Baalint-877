@@ -1,7 +1,7 @@
-<img src="assets/header.svg" alt="Baalintdev_exe — Developer" width="100%" />
+<img src="assets/header.svg?v=2" alt="Baalintdev_exe - Software and Web Engineer" width="100%" />
 
 <p align="center">
-  <img src="assets/typing.svg" alt="building things for the web · learning something new every day · turning ideas into working software" width="100%" />
+  <img src="assets/typing.svg?v=2" alt="building software and web apps · scripting game servers in Pawn · learning something new every day" width="100%" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@ Hi, I'm Baalint, a developer from Hungary. I like building things, learning how 
 
 ## ✦ Toolbox
 
-<img src="assets/stack.svg" alt="JavaScript, TypeScript, Python, HTML, CSS, Git, React, Node.js, Tailwind CSS, Vite, GitHub, VS Code" width="100%" />
+<img src="assets/stack.svg?v=2" alt="HTML, CSS, JavaScript, Node.js, MySQL, C#, Python, Pawn, Git, GitHub" width="100%" />
 
 ## ✦ Activity
 
