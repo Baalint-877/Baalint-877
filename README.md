@@ -11,7 +11,7 @@
 
 ## ✦ About
 
-Hi, I'm Baalint, a Software and Web Engineer.
+Hi, I'm Baalint, a Software & Web Engineer.
 
 <img src="assets/focus.svg" alt="Focus areas: build, learn, ship" width="100%" />
 
