@@ -1,7 +1,7 @@
 <img src="assets/header.svg?v=2" alt="Baalintdev_exe - Software and Web Engineer" width="100%" />
 
 <p align="center">
-  <img src="assets/typing.svg?v=2" alt="building software and web apps · scripting game servers in Pawn · learning something new every day" width="100%" />
+  <img src="assets/typing.svg?v=2" alt="building software and web apps · scripting game servers in Lua · learning something new every day" width="100%" />
 </p>
 
 <p align="center">
