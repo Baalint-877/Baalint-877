@@ -40,7 +40,6 @@
 <text x="32" y="122.6" fill="#8A87A8" font-family="ui-monospace, SFMono-Regular, JetBrains Mono, Consolas, monospace" font-size="10">mon</text>
 <text x="32" y="156.5" fill="#8A87A8" font-family="ui-monospace, SFMono-Regular, JetBrains Mono, Consolas, monospace" font-size="10">wed</text>
 <text x="32" y="190.3" fill="#8A87A8" font-family="ui-monospace, SFMono-Regular, JetBrains Mono, Consolas, monospace" font-size="10">fri</text>
-<rect class="c" style="animation-delay:0.0s" x="70.0" y="112.0" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2025-12-22: 0 contributions</title></rect>
 <rect class="c" style="animation-delay:0.02s" x="70.0" y="128.9" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2025-12-23: 0 contributions</title></rect>
 <rect class="c" style="animation-delay:0.04s" x="70.0" y="145.9" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2025-12-24: 0 contributions</title></rect>
 <rect class="c" style="animation-delay:0.06s" x="70.0" y="162.8" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2025-12-25: 0 contributions</title></rect>
@@ -405,6 +404,7 @@
 <rect class="c" style="animation-delay:1.885s" x="934.1" y="196.7" width="13.22" height="13.22" rx="3.5" fill="#6A3FD8"><title>2026-12-19: 1 contributions</title></rect>
 <rect class="p" style="animation-delay:1.905s" x="934.1" y="213.7" width="13.22" height="13.22" rx="3.5" fill="#22D3EE"><title>2026-12-20: 12 contributions</title></rect>
 <rect class="c" style="animation-delay:1.82s" x="951.1" y="112.0" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2026-12-21: 0 contributions</title></rect>
+<rect class="c" style="animation-delay:1.84s" x="951.1" y="128.9" width="13.22" height="13.22" rx="3.5" fill="#17142B"><title>2026-12-22: 0 contributions</title></rect>
 <text x="844" y="54" fill="#8A87A8" font-family="ui-monospace, SFMono-Regular, JetBrains Mono, Consolas, monospace" font-size="10">less</text>
 <rect x="874" y="45" width="11" height="11" rx="3" fill="#17142B"/>
 <rect x="889" y="45" width="11" height="11" rx="3" fill="#3B2A7A"/>
@@ -418,7 +418,7 @@
 </g>
 <g class="st" style="animation-delay:1.3499999999999999s">
 <line x1="252.0" y1="262" x2="252.0" y2="304" stroke="#fff" stroke-opacity=".10"/>
-<text x="266.0" y="288" fill="url(#ink)" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="32" font-weight="800">2d</text>
+<text x="266.0" y="288" fill="url(#ink)" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="32" font-weight="800">0d</text>
 <text x="266.0" y="307" fill="#8A87A8" font-family="ui-monospace, SFMono-Regular, JetBrains Mono, Consolas, monospace" font-size="11">current streak</text>
 </g>
 <g class="st" style="animation-delay:1.5s">
